@@ -2,7 +2,7 @@
 
 This repository contains the computational code associated with the manuscript:
 
-Pu Ern Kow, Pu-Zhao Kow. *"On the Identification of the Variation of the Volatility Process from European Option Prices."*
+Pu Ern Kow, Pu-Zhao Kow. *"On the Identification of the Variation of the Volatility Process from European Option Prices."*, [arXiv:2612.04789](https://arxiv.org/abs/2612.04789)
 
 The code is provided to support the numerical experiments and computational results presented in the manuscript.
 
